@@ -1,0 +1,4 @@
+machine_status,error_type,count
+BROKEN,False Negative,5
+NORMAL,False Positive,6
+RECOVERING,False Negative,7

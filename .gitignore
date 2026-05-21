@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+
+# Local/raw analysis artifacts that are too large or not needed for Streamlit Cloud
+data/raw/
+data/processed/
+experiments/oof_predictions.csv
+models/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
